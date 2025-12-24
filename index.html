@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vaaradhi.com</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;  
+       
+    }
+
+    .color {
+      background-color: orange;
+      padding: 10px 0px;
+      font-size: x-large;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+    }
+
+    .menu {
+      display: flex;
+      gap: 10px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      font-size: 20px;
+      color: black;
+      padding: 0 10px;
+    }
+
+    .icons {
+      display: flex;
+      gap: 15px;
+      font-size: 20px;
+    }
+
+    .c1 {
+      font-size: 30px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .c2 {
+      text-align: left;
+      font-size: 20px;
+      color: black;
+      margin-bottom: 10px;
+      padding-left: 20px;
+    }
+
+    .filters-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 30px;
+      margin-top: 20px;
+    }
+
+    .filters-bar button {
+      padding: 8px 15px;
+      font-size: 16px;
+      border: 1px solid #333;
+      background: white;
+      cursor: pointer;
+    }
+
+    .filters-bar select {
+      padding: 5px 10px;
+      font-size: 16px;
+    }
+
+    .sortby {
+      display: flex;
+      gap: 40px;
+      font-size: 20px;
+    }
+
+    .sortby a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      
+      display: flex;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .sidebar {
+      
+      flex: 0 0 250px;
+      background-color:rgb(230, 228, 228);
+      padding: 20px;
+      
+    
+    }
+
+    .sidebar h3 {
+      margin-top: 20px;
+    }
+
+    .sidebar label {
+      display: block;
+      margin: 5px 0;
+    }
+
+    .rightbar {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      background-color: white;
+      padding: 5px;
+      }
+
+    .product-card {
+      flex: 0 0 250px;
+      position: relative;
+       border: 1px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+      padding: 10px;
+    
+      text-align: center;
+      height: 480px;
+      width: 150px;
+    }
+
+    .product-card img {
+      width: 250px;
+      height: 250px;
+      border-radius: 5px;
+    }
+
+    .badge-top {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: orange;
+      color: white;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    .badge-save {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: green;
+      color: white;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+     .product-title {
+      font-weight: bold;
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #5e3b00;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      font-size: 14px;
+      margin-left: 8px;
+    }
+
+    .add-cart {
+      background-color: brown;
+      color: white;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .add-cart:hover {
+      background-color:blue;
+    }
+
+    .i {
+      color: orange;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="color">
+    <marquee><strong>🚐 Shipping on all Orders ₹ 999 & above</strong></marquee>
+  </div>
+
+  <div class="navbar">
+    <div><img src="https://vaaradhifarms.com/cdn/shop/files/VF_logo_final-02.png?v=1737443815&width=320" alt="logo" height="80px"></div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">View Collections</a>
+      <a href="#">Shop All</a>
+      <a href="#">FAQ</a>
+      <a href="#">Track Your Order</a>
+      <a href="#">Contact Us</a>
+      <input type="text" placeholder="Search..." class="search-bar">
+    </div>
+    <div class="icons">
+      <i class="fa fa-search"></i>
+      <i class="fa fa-user"></i>
+      <i class="fa fa-shopping-cart"></i>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="c1"><b>Shop All</b></div>
+  <div class="c2">Home / Shop All</div>
+
+  <div class="filters-bar">
+    <button><i class="fa fa-filter"></i> Filter</button>
+    <div class="sortby">
+      <strong>97 Products</strong>
+      <a href="#">II</a><a href="#">III</a><a href="#">IIII</a><a href="#">IIII</a>
+      <select>
+       <option >sort by</option>
+        <option value="oil">Oil</option>
+        <option value="rice">Rice</option>
+      </select>
+    </div>
+  </div>
+<hr>
+<div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>Availability</h3>
+      <label><input type="checkbox"> In Stock (89)</label>
+      <label><input type="checkbox"> Out Of Stock (8)</label>
+      <hr>
+      <h3>Price</h3>
+      <input type="range">
+      <div>
+        <select>
+          <option>From</option>
+          <option>0</option>
+          <option>10</option>
+          <option>20</option>
+        </select>
+        <select>
+          <option>To</option>
+          <option>100</option>
+          <option>200</option>
+          <option>300</option>
+        </select>
+      </div>
+      <hr>
+      <h3>Collection</h3>
+      <label><input type="checkbox"> General(1)</label>
+      <label><input type="checkbox"> Honey (12)</label>
+      <label><input type="checkbox"> Pickles (11)</label>
+      <label><input type="checkbox"> Sweets & Snacks (18)</label>
+      <label><input type="checkbox"> Sweetener & Salt (13)</label>
+      <label class="i">+Show More</label>
+      <hr>
+      <h3>Quantity</h3>
+      <label><input type="checkbox"> 3g (2)</label>
+      <label><input type="checkbox"> 25g (17)</label>
+      <label><input type="checkbox"> 50g (8)</label>
+      <label><input type="checkbox"> 100g (61)</label>
+      <label><input type="checkbox"> 200g (5)</label>
+      <label class="i">+Show More</label>
+    </div>
+
+    <!-- Product Section -->
+    <div class="rightbar">
+      <!-- Product Card -->
+      <div class="product-card">
+        <div class="badge-top">🔥 Top Selling</div>
+        <div class="badge-save">Save 6%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/20250422_145310.png?v=1745565198&width=400" alt="Honey">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Farm Fresh Raw<br>Natural Honey</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 940.00 <span class="old-price">Rs. 1,000.00</span></div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+
+
+
+
+
+      <div class="product-card">
+        <div class="badge-top">🔥 Top Selling</div>
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/20250423_202558_1.png?v=1745565566&width=400" alt="ghee">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+        </div>
+        <div class="product-title">A2 Desi Cow Cultured Ghee</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 1000.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-top">🔥 Top Selling</div>
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/20250405_164532.png?v=1743859831&width=400" alt="forest homey">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Wild Raw Forest Honey</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 950.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/Adityark_a_bag_of_a_tan_colored_product_filled_with_turmeric_ki_30bdb482-db0c-4404-8b6c-cb59bec40502.png?v=1685016262&width=400" alt="turmeric">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Unprocessed Natural Turmeric</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 900.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+         <div class="badge-save">Save 18%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/image_519177bc-9938-4cfb-b9ad-8b723ca31af2.png?v=1689100808&width=400" alt="chilli">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Natural Red Chilli Powder</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 850.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 3%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/20250423_202638.png?v=1745565465&width=400" alt="small bee honey">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Small bee forest honey</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 800.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 4%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/WhatsApp_Image_2024-09-24_at_11.20.47_PM.jpg?v=1727416947&width=400" alt="phal juice">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-half" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Lakshman Phal Juice</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 800.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+         <div class="badge-save">Save 4%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_Indian_dry_Saffron_-_kesar_on_a_brown_bowl_kitchen_b_bc1c5136-f9e9-4f28-8a0f-51d3308b093d.png?v=1705982784&width=400" alt="saffron">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-sta-or" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Authentic Kashmiri Saffron</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 700.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+     <div class="product-card">
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/deepixelstudios_wild_turmeric_powder_in_a_pouch_1080x1080_6ffdbe7d-eba2-434a-940f-9d40d1290ee2.png?v=1714064230&width=400" alt="turmeric">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Forest Turmeric Powder</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 750.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+         <div class="badge-save">Save 2%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/LIP_BALM_ORIGINAL_TYPE_3.png?v=1750331198&width=400" alt="lip balm">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Bee Wax Lip Balm Original</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 600.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+     <div class="product-card">
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_dark_red_pickle_paste_soaking_in_oil_in_a_white_bowl_eef36501-a599-44f3-88c4-743bedafae43.webp?v=1717776675&width=400" alt="pickle">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Gongura pickle</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 660.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 1%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/42bellampowder.png?v=1730945058&width=400" alt="powder">
+        <div><i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i></div>
+        <div class="product-title">Jaggery Powder</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 780.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 15%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/6Jaggery.png?v=1730907747&width=400" alt="jaggery bar">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Jaggery Bar</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 550.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+         <div class="badge-save">Save 8%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_red_tomato_pickle_paste_soaking_in_oil_in_a_white_bo_c71296a6-5057-4889-91bb-ef92c5b4b189.webp?v=1718338434&width=400" alt="pickle">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Tomato Pickle</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 440.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 10%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/4.png?v=1731322032&width=400" alt="korra">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Korra Murukulu</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 600.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 3%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/lgxiwva8_4b0ddc7f-5823-427d-a49c-109a18bda05d.png?v=1731351510&width=400" alt="kobbari">
+        <div><i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i></div>
+        <div class="product-title">Kobbari Laddu</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 700.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_grated_dry_red_chilli_pickle_paste_in_a_white_bowl_f_6f4c1b1e-be34-4f0a-83d9-6fcde5168731.webp?v=1717779798&width=400" alt="pickle">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Pandu mirchi pickle</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 800.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 1%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_black_pickle_paste_soaking_in_oil_in_a_white_bowl_fr_ef09eb14-ea5c-400d-bceb-29779d7b725e.webp?v=1717780032&width=400" alt="pickle">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Karivepaku pickle</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 1000.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+    <div class="badge-save">Save 2%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/9.png?v=1731326527&width=400" alt="laddu">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Sunni Laddu</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 250.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+         <div class="badge-save">Save 3%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/Adityark_a_medium_tall_glass_jar_with_a_normal_black_lid_the_ja_ba41b589-5389-4c39-b8e0-c3480a91a5ce.png?v=1685025223&width=400" alt="bee pollen">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title ">Bee Pollen</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 300.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 4%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_brown_mango_pickle_in_a_bowl_front_angle_kitchen_bac_1ef99a2f-2733-4f99-bbf3-7c14cbc7dcd5.webp?v=1717774635&width=400" alt="pickle">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Mango pickle</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 400.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+     <div class="product-card">
+        <div class="badge-save">Save 5%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/11.png?v=1731326740&width=400" alt="chikki">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Groundnut Chikki</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 500.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 6%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/AviseNuvvulaUndalu.png?v=1732279359&width=400" alt="undalu">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Avise Nuvvula Undalu</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 600.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    <div class="product-card">
+        <div class="badge-save">Save 7%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/RagiLaddu.png?v=1732359982&width=400" alt="laddu">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Ragi Laddu</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 300.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+  <div class="product-card">
+        <div class="badge-save">Save 8%</div>
+        <img src="https://vaaradhifarms.com/cdn/shop/files/4HimalayanSalt.png?v=1730906489&width=400" alt="salt">
+        <div>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+            <i class="fa fa-star-o" style="color: orange;"></i>
+        </div>
+        <div class="product-title">Himalayan Rock Salt Crystals</div>
+        <select>
+          <option>1kg</option>
+          <option>1/2kg</option>
+          <option>1/4kg</option>
+          <option>1/3kg</option>
+        </select>
+        <div class="price">Rs. 150.00 </div>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    </div>
+</body>
+</html>
